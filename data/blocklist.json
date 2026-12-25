@@ -1,0 +1,9 @@
+{
+  "version": "1.0",
+  "rules": [
+    "*.in",
+    "https://www.gamazi.com*",
+    "https://my3cloud.com*",
+    "https://tryedesign.com*"
+  ]
+}
